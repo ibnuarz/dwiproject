@@ -1,0 +1,27 @@
+LANGKAH UPGRADE KE NUXT 4
+=========================
+
+1. Install Node.js 24 LTS dari https://nodejs.org/
+
+2. Verifikasi instalasi Node.js:
+   node --version
+   (harus menampilkan v24.x.x)
+
+3. Hapus node_modules dan lock file:
+   Remove-Item -Recurse -Force node_modules
+   Remove-Item package-lock.json
+
+4. Update package.json untuk Nuxt 4:
+   Ganti versi di package.json atau jalankan:
+   npm install nuxt@latest
+
+5. Install ulang dependencies:
+   npm install
+
+6. Jalankan development server:
+   npm run dev
+
+CATATAN PENTING:
+- Nuxt 4 memerlukan Node.js 20.19.0 atau lebih tinggi
+- Beberapa breaking changes mungkin terjadi, perhatikan warning/error
+- Backup dulu project sebelum upgrade

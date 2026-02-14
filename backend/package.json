@@ -1,0 +1,43 @@
+{
+  "name": "dwiproject-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development DANGEROUSLY_DISABLE_HOST_CHECK=true tsx src/server.ts",
+    "build": "tsc",
+    "start": "cross-env NODE_ENV=production node dist/server.js",
+    "payload": "cross-env NODE_ENV=development payload"
+  },
+  "keywords": [
+    "payload",
+    "cms",
+    "blog"
+  ],
+  "author": "Dwianto Capital",
+  "license": "ISC",
+  "dependencies": {
+    "@payloadcms/bundler-vite": "^0.1.7",
+    "@payloadcms/bundler-webpack": "^1.0.7",
+    "@payloadcms/db-mongodb": "^1.7.2",
+    "@payloadcms/richtext-slate": "^1.5.2",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongodb": "^7.1.0",
+    "payload": "^2.30.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.9",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@faceless-ui/modal": "2.0.2"
+  }
+}

@@ -1,0 +1,290 @@
+<template>
+  <div>
+    <!-- Hero Section -->
+    <section class="relative py-20 bg-insights-hero bg-cover bg-center bg-fixed">
+      <div class="absolute inset-0 bg-gradient-to-r from-primary/40 to-primary/20"></div>
+      
+      <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white/95 backdrop-blur-sm rounded-lg p-8 md:p-12">
+          <!-- Tags and Date -->
+          <div class="flex flex-wrap items-center gap-3 mb-6">
+            <span class="bg-primary/10 text-primary text-sm font-semibold px-4 py-2 rounded-full">
+              Private Equity
+            </span>
+            <span class="text-gray-500 text-sm">
+              January 10, 2026
+            </span>
+            <span class="text-gray-500 text-sm">
+              10 min read
+            </span>
+          </div>
+
+          <!-- Title -->
+          <h1 class="text-3xl md:text-5xl font-bold text-gray-900 mb-6">
+            PE Investment Trends in Indonesia's Tech Sector
+          </h1>
+
+          <!-- Meta Info -->
+          <div class="flex items-center gap-4 text-gray-600">
+            <div class="flex items-center gap-2">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+              </svg>
+              <span>By Dwianto Capital Advisory</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Article Content -->
+    <article class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Featured Image -->
+        <img 
+          src="~/assets/img/insight/b2.avif" 
+          alt="Private Equity Investment in Indonesia" 
+          class="w-full h-96 object-cover rounded-lg mb-12 shadow-lg"
+        >
+
+        <!-- Content -->
+        <div class="prose prose-lg max-w-none">
+          <p class="text-xl text-gray-600 leading-relaxed mb-8">
+            Indonesia's technology sector has emerged as a hotbed for private equity investment, driven by rapid digitalization, a young and tech-savvy population, and supportive government policies. This comprehensive analysis explores the current trends and future outlook.
+          </p>
+
+          <h2 class="text-3xl font-bold text-gray-900 mt-12 mb-6">
+            The Indonesian Tech Boom
+          </h2>
+          
+          <p class="text-gray-700 leading-relaxed mb-6">
+            With over 270 million people and a rapidly growing middle class, Indonesia represents Southeast Asia's largest digital economy. The country's internet economy is projected to reach $130 billion by 2025, making it an attractive destination for private equity investors seeking high-growth opportunities.
+          </p>
+
+          <p class="text-gray-700 leading-relaxed mb-6">
+            The COVID-19 pandemic accelerated digital adoption across all sectors, from e-commerce and fintech to edtech and healthtech. This shift has created a fertile environment for PE investors looking to capitalize on digital transformation trends.
+          </p>
+
+          <div class="bg-blue-50 border-l-4 border-primary p-6 my-8">
+            <p class="text-gray-700 font-semibold mb-2">Key Statistics:</p>
+            <ul class="list-disc list-inside space-y-2 text-gray-700">
+              <li>PE investments in Indonesian tech reached $5.2 billion in 2025</li>
+              <li>Over 2,400 tech startups operating across the archipelago</li>
+              <li>Digital adoption rate increased by 45% post-pandemic</li>
+              <li>5 unicorns and 12 potential unicorns identified</li>
+            </ul>
+          </div>
+
+          <h2 class="text-3xl font-bold text-gray-900 mt-12 mb-6">
+            Hot Sectors Attracting PE Capital
+          </h2>
+
+          <h3 class="text-2xl font-bold text-gray-900 mt-8 mb-4">
+            1. Fintech and Digital Banking
+          </h3>
+          
+          <p class="text-gray-700 leading-relaxed mb-6">
+            Financial technology remains the most attractive sector for PE investors. With 80% of Indonesia's population still unbanked or underbanked, fintech companies offering digital payments, lending, and wealth management solutions are seeing explosive growth. Major deals in 2025 included investments in digital wallet providers and peer-to-peer lending platforms.
+          </p>
+
+          <h3 class="text-2xl font-bold text-gray-900 mt-8 mb-4">
+            2. E-commerce and Social Commerce
+          </h3>
+          
+          <p class="text-gray-700 leading-relaxed mb-6">
+            The shift to online shopping continues to accelerate, with social commerce emerging as a particularly dynamic segment. Platforms integrating social media with e-commerce functionality are attracting significant PE interest, especially those focusing on tier 2 and tier 3 cities where growth potential remains largely untapped.
+          </p>
+
+          <h3 class="text-2xl font-bold text-gray-900 mt-8 mb-4">
+            3. Logistics and Supply Chain Tech
+          </h3>
+          
+          <p class="text-gray-700 leading-relaxed mb-6">
+            Indonesia's geographic complexity, with over 17,000 islands, creates both challenges and opportunities in logistics. PE funds are investing heavily in companies that use technology to optimize supply chains, improve last-mile delivery, and connect remote regions to major commercial centers.
+          </p>
+
+          <h3 class="text-2xl font-bold text-gray-900 mt-8 mb-4">
+            4. Healthtech and Telemedicine
+          </h3>
+          
+          <p class="text-gray-700 leading-relaxed mb-6">
+            The pandemic highlighted significant gaps in Indonesia's healthcare infrastructure. Telemedicine platforms, digital health records systems, and pharmaceutical e-commerce have attracted substantial PE investment as they work to improve healthcare access for millions of Indonesians.
+          </p>
+
+          <h2 class="text-3xl font-bold text-gray-900 mt-12 mb-6">
+            Investment Strategies and Deal Structures
+          </h2>
+
+          <p class="text-gray-700 leading-relaxed mb-6">
+            PE investors in Indonesia's tech sector are employing diverse strategies:
+          </p>
+
+          <div class="space-y-6 mb-8">
+            <div class="border-l-4 border-accent pl-6">
+              <h4 class="text-lg font-bold text-gray-900 mb-2">Growth Capital</h4>
+              <p class="text-gray-700">
+                Providing expansion capital to established startups with proven business models, typically at Series B or C stage. This represents the largest share of PE investments.
+              </p>
+            </div>
+
+            <div class="border-l-4 border-accent pl-6">
+              <h4 class="text-lg font-bold text-gray-900 mb-2">Buy-and-Build</h4>
+              <p class="text-gray-700">
+                Acquiring platform companies and rolling up smaller competitors to create market leaders. This strategy is particularly popular in fragmented sectors like logistics and edtech.
+              </p>
+            </div>
+
+            <div class="border-l-4 border-accent pl-6">
+              <h4 class="text-lg font-bold text-gray-900 mb-2">Secondary Buyouts</h4>
+              <p class="text-gray-700">
+                Purchasing stakes from earlier-stage investors looking to exit, often at more mature companies approaching IPO readiness.
+              </p>
+            </div>
+          </div>
+
+          <h2 class="text-3xl font-bold text-gray-900 mt-12 mb-6">
+            Regulatory Environment and Government Support
+          </h2>
+
+          <p class="text-gray-700 leading-relaxed mb-6">
+            The Indonesian government has actively worked to create a favorable environment for tech investment through several initiatives:
+          </p>
+
+          <ul class="list-disc list-inside space-y-3 text-gray-700 mb-6 ml-4">
+            <li><strong>Digital Economy Roadmap:</strong> Clear policy framework supporting digital transformation across all sectors</li>
+            <li><strong>Regulatory Sandbox:</strong> Allowing fintech and other tech companies to test innovations with regulatory flexibility</li>
+            <li><strong>Tax Incentives:</strong> Reduced corporate tax rates for tech companies and R&D tax credits</li>
+            <li><strong>Investment Facilitation:</strong> Streamlined foreign investment approval processes through the Indonesia Investment Coordinating Board</li>
+          </ul>
+
+          <p class="text-gray-700 leading-relaxed mb-6">
+            However, investors must navigate certain regulatory complexities, including foreign ownership restrictions in specific sectors and evolving data privacy regulations. Working with experienced local advisors is crucial for successful deal execution.
+          </p>
+
+          <h2 class="text-3xl font-bold text-gray-900 mt-12 mb-6">
+            Challenges and Risk Factors
+          </h2>
+
+          <p class="text-gray-700 leading-relaxed mb-6">
+            While opportunities abound, PE investors must be mindful of several challenges:
+          </p>
+
+          <div class="bg-yellow-50 rounded-lg p-6 my-8">
+            <h4 class="text-lg font-bold text-gray-900 mb-3">Key Risk Areas:</h4>
+            <ul class="space-y-2 text-gray-700">
+              <li>• <strong>Valuation Concerns:</strong> Some sectors showing signs of overheating with inflated valuations</li>
+              <li>• <strong>Regulatory Changes:</strong> Evolving regulations around data privacy, foreign ownership, and sector-specific rules</li>
+              <li>• <strong>Competition:</strong> Intense competition from regional and global tech giants entering the market</li>
+              <li>• <strong>Talent Shortage:</strong> Limited pool of experienced tech executives and specialized talent</li>
+              <li>• <strong>Infrastructure Gaps:</strong> Uneven digital infrastructure across the archipelago</li>
+            </ul>
+          </div>
+
+          <h2 class="text-3xl font-bold text-gray-900 mt-12 mb-6">
+            Exit Strategies and Returns
+          </h2>
+
+          <p class="text-gray-700 leading-relaxed mb-6">
+            PE investors in Indonesian tech companies have multiple exit options:
+          </p>
+
+          <p class="text-gray-700 leading-relaxed mb-6">
+            <strong>IPOs:</strong> The Indonesia Stock Exchange has seen increased tech listings, with several successful IPOs delivering strong returns. Regulatory reforms have made dual-listing in Singapore and Hong Kong more accessible.
+          </p>
+
+          <p class="text-gray-700 leading-relaxed mb-6">
+            <strong>Strategic Sales:</strong> Multinational corporations and regional tech giants actively acquire Indonesian tech companies to gain market access.
+          </p>
+
+          <p class="text-gray-700 leading-relaxed mb-6">
+            <strong>Secondary Sales:</strong> A liquid secondary market is developing, allowing PE funds to sell stakes to other financial investors.
+          </p>
+
+          <h2 class="text-3xl font-bold text-gray-900 mt-12 mb-6">
+            Future Outlook
+          </h2>
+
+          <p class="text-gray-700 leading-relaxed mb-6">
+            The outlook for PE investment in Indonesia's tech sector remains highly positive. Key trends to watch include:
+          </p>
+
+          <ul class="list-disc list-inside space-y-3 text-gray-700 mb-8 ml-4">
+            <li>Continued growth in digital financial services as financial inclusion initiatives expand</li>
+            <li>Increased focus on sustainable and green technology solutions</li>
+            <li>Rise of B2B SaaS companies serving Indonesia's small and medium enterprises</li>
+            <li>Growing interest in agritech and supply chain digitalization</li>
+            <li>Emergence of Web3 and blockchain applications in various sectors</li>
+          </ul>
+
+          <p class="text-gray-700 leading-relaxed mb-6">
+            As the sector matures, we expect to see larger deal sizes, increased institutional investor participation, and more sophisticated investment structures. Companies that can demonstrate clear paths to profitability and sustainable unit economics will be best positioned to attract PE capital.
+          </p>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="mt-16 p-8 bg-gradient-to-r from-primary to-primary-light rounded-lg text-white">
+          <h3 class="text-2xl font-bold mb-4">
+            Interested in PE Investment Opportunities in Indonesia?
+          </h3>
+          <p class="text-lg mb-6 text-gray-100">
+            Our team provides comprehensive advisory services for private equity investors targeting Indonesia's tech sector.
+          </p>
+          <NuxtLink 
+            to="/en/contact" 
+            class="inline-block bg-accent hover:bg-accent-light text-white px-8 py-3 rounded-lg text-lg font-semibold transition-colors duration-200"
+          >
+            Schedule a Consultation
+          </NuxtLink>
+        </div>
+
+        <!-- Back to Insights -->
+        <div class="mt-12 text-center">
+          <NuxtLink 
+            to="/en/insights" 
+            class="inline-flex items-center gap-2 text-primary hover:underline text-lg font-semibold"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+            </svg>
+            Back to All Insights
+          </NuxtLink>
+        </div>
+      </div>
+    </article>
+  </div>
+</template>
+
+<script setup>
+const { t } = useI18n()
+const localePath = useLocalePath()
+
+useHead({
+  title: 'PE Investment Trends in Indonesia\'s Tech Sector | Dwianto Capital Advisory',
+  meta: [
+    { 
+      name: 'description', 
+      content: 'An analysis of private equity flows into Indonesia\'s rapidly growing technology and startup ecosystem. Expert insights on fintech, e-commerce, and digital transformation.'
+    },
+    {
+      name: 'keywords',
+      content: 'private equity, Indonesia, tech sector, fintech, e-commerce, digital transformation, startup ecosystem, PE investment'
+    }
+  ]
+})
+</script>
+
+<style scoped>
+.bg-insights-hero {
+  background-image: url('~/assets/img/insight/b1.avif');
+}
+
+.prose h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.prose h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+</style>

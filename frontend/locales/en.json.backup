@@ -1,0 +1,613 @@
+{
+  "seo": {
+    "defaultTitle": "Dwianto Capital Advisory - Expert M&A and Capital Advisory",
+    "defaultDescription": "Professional capital advisory services including mergers & acquisitions, private equity, cross-border investments, business matchmaking, and exit strategy planning.",
+    "defaultKeywords": "capital advisory, M&A, mergers acquisitions, private equity, investment advisory, business consulting, Dwianto Capital, Jakarta",
+    "home": {
+      "title": "Home - Dwianto Capital Advisory",
+      "description": "Expert support for M&A, private equity, and cross-border investments in Indonesia's dynamic market."
+    },
+    "about": {
+      "title": "About Us - Dwianto Capital Advisory",
+      "description": "Learn about Dwianto Capital Advisory - our mission, vision, and expertise in strategic transactions across Southeast Asia."
+    }
+  },
+  
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "insights": "Insights",
+    "contact": "Contact Us"
+  },
+  
+  "homepage": {
+    "hero": {
+      "title": "Dwianto Capital Advisory",
+      "subtitle": "Expert support for M&A, private equity, and cross-border investments in Indonesia's dynamic market.",
+      "cta": "Learn More"
+    },
+    "coreService": {
+      "title": "Strategic Advisory for Visionary Capital",
+      "description": "Dwianto Capital Advisory is a Jakarta-based boutique advisory firm specializing in M&A, private equity, exit strategies, and cross-border investments. We provide full strategic and legal assistance for business exits and capital transactions in Indonesia."
+    },
+    "whyUs": {
+      "title": "Why Us",
+      "description": "Dwianto Capital Advisory was founded to harness Indonesia's booming emerging market. Combining deep local insight with global expertise, we offer seamless end-to-end advisory covering M&A, private equity, cross-border investments, business matchmaking, and exit strategy to maximize value at every stage."
+    },
+    "advisoryServices": {
+      "title": "Advisory Services Overview",
+      "subtitle": "Dwianto Capital Advisory combines deep local insight with global expertise to deliver end-to-end advisory services",
+      "crossBorder": {
+        "title": "Cross-border Investments",
+        "description": "Our market-entry strategies, regulatory guidance, and local partnerships connect global capital to Indonesia's growth."
+      },
+      "matchmaking": {
+        "title": "Business Matchmaking",
+        "description": "Leveraging our network, we link Indonesian enterprises with international investors for mutually beneficial collaborations."
+      },
+      "ma": {
+        "title": "Mergers & Acquisitions (M&A)",
+        "description": "We support deal origination, capital structuring, portfolio management, and strategic exits for optimal returns."
+      },
+      "pe": {
+        "title": "Private Equity Advisory",
+        "description": "From target screening and due diligence to valuation, negotiation, and execution, we drive seamless transactions."
+      },
+      "exit": {
+        "title": "Exit Strategies",
+        "description": "Comprehensive exit planning and execution to maximize valuation and ensure smooth transitions."
+      }
+    },
+    "businessMatchmaking": {
+      "title": "Business Matchmaking",
+      "subtitle": "Connecting Indonesian businesses with global investors for tailored growth",
+      "valueMax": {
+        "title": "Value Maximization",
+        "description": "Unlock new growth by matching you with the right investors, every partnership engineered for maximum impact."
+      },
+      "personalized": {
+        "title": "Personalized Matchmaking Services",
+        "description": "Tailored connections based on sector expertise and long-term strategic fit."
+      },
+      "crossBorder": {
+        "title": "Cross-Border Growth",
+        "description": "Bridging markets to expand your footprint across Asia and beyond."
+      }
+    },
+    "cta": {
+      "title": "Ready to Grow Your Business?",
+      "subtitle": "Discuss your strategic opportunities with our expert team today.",
+      "button": "Schedule Consultation"
+    }
+  },
+
+  "about": {
+    "hero": {
+      "title": "About Dwianto Capital Advisory",
+      "subtitle1": "You grow the business. We unlock its true value.",
+      "subtitle2": "We are a Jakarta-based boutique firm delivering end-to-end M&A, private equity, exit strategy planning and cross-border advisory combining deep local insight with global networks.",
+      "cta": "Learn",
+      "trusted": "Trusted by leading industry experts."
+    },
+    "mission": {
+      "title": "Our Mission & Vision",
+      "text1": "At Dwianto Capital Advisory, our mission is to empower Southeast Asian enterprises and investors with precision, integrity, and strategic clarity.",
+      "text2": "We envision a region where every transaction unlocks new growth and shared success."
+    },
+    "approach": {
+      "title": "Our Approach",
+      "subtitle": "We deliver a fully integrated service suite fusing M&A, private equity, cross-border strategy, business matchmaking, and exit planning—tailored to each client's goals.",
+      "measurable": {
+        "title": "Measurable Impact",
+        "description": "Results-driven approach ensuring tangible outcomes and continuous improvement for your business."
+      },
+      "unified": {
+        "title": "Unified Strategy",
+        "description": "Comprehensive solutions aligned with your strategic objectives for optimal results."
+      },
+      "tailored": {
+        "title": "Tailored Execution",
+        "description": "Customized plans and actions designed to meet your unique business needs effectively."
+      }
+    },
+    "expertise": {
+      "title": "Our Expertise",
+      "subtitle": "Discover our specialized, niche advisory services tailored to your precise needs:",
+      "ma": {
+        "title": "M&A Services",
+        "description": "End-to-end support: target screening, due diligence, valuation, negotiation, closing."
+      },
+      "pe": {
+        "title": "Private Equity Advisory",
+        "description": "Deal origination, capital structuring, portfolio oversight, and exit design."
+      },
+      "crossBorder": {
+        "title": "Cross-Border Investments",
+        "description": "Market entry, regulatory guidance, and local partnership facilitation."
+      },
+      "matchmaking": {
+        "title": "Business Matchmaking",
+        "description": "Connecting Indonesian innovators with global investors for strategic partnerships."
+      },
+      "exit": {
+        "title": "Exit Strategy Planning",
+        "description": "Complete exit blueprints to maximize returns and ensure smooth transitions."
+      }
+    },
+    "founder": {
+      "title": "Meet Our Founder",
+      "name": "Ijlal Falih Dwianto",
+      "role": "Founder & Director",
+      "bio1": "Ijlal Falih Dwianto is a law graduate specializing in international business law. His experience in mergers and acquisitions, private equity, and compliance at an international law firm, as well as his management of his own family business, has equipped him with the expertise to oversee strategic cross-border transactions from Indonesia, particularly for businesses with global exposure.",
+      "bio2": "As a seasoned market analyst and licensed attorney, Dwianto combines local knowledge with global execution to create real value for clients.",
+      "cta": "Learn"
+    },
+    "cta": {
+      "title": "Ready to Unlock Your True Value Now?",
+      "subtitle": "Discover how our boutique expertise can transform your next transaction.",
+      "button": "Learn More",
+      "trusted": "Trusted by clients internationally"
+    }
+  },
+
+  "footer": {
+    "description": "Expert capital advisory services including mergers & acquisitions, private equity advisory, cross-border investments, business matchmaking, and exit strategy planning.",
+    "services": {
+      "title": "Services",
+      "ma": "Mergers & Acquisitions",
+      "pe": "Private Equity Advisory",
+      "crossborder": "Cross-border Investments",
+      "matchmaking": "Business Matchmaking",
+      "exit": "Exit Strategy Planning"
+    },
+    "contact": {
+      "title": "Contact Info",
+      "email": "contact{'@'}dwiantocapital.com",
+      "location": "Jakarta, Indonesia",
+      "phone": "+62 21 1234 5678"
+    },
+    "copyright": "© {year} Dwianto Capital Advisory. All rights reserved."
+  },
+  
+  "services": {
+    "title": "Layanan Kami",
+    "subtitle": "Solusi finansial komprehensif yang disesuaikan dengan tujuan unik Anda",
+    "investment": {
+      "title": "Manajemen Investasi",
+      "description": "Portofolio yang dirancang khusus dengan strategi yang telah terbukti untuk memaksimalkan pengembalian sambil mengelola risiko."
+    },
+    "wealth": {
+      "title": "Perencanaan Kekayaan",
+      "description": "Perencanaan finansial holistik yang mencakup aset, pajak, dan strategi warisan untuk mengamankan masa depan Anda."
+    },
+    "risk": {
+      "title": "Manajemen Risiko",
+      "description": "Perlindungan komprehensif dan strategi mitigasi risiko untuk melindungi investasi dan kekayaan Anda."
+    }
+  },
+  
+  "whyChoose": {
+    "title": "Mengapa Memilih Elite Capital Advisory?",
+    "expert": {
+      "title": "Keahlian Terpercaya",
+      "description": "Tim profesional berpengalaman 25+ tahun dengan track record yang terbukti di pasar finansial global."
+    },
+    "personalized": {
+      "title": "Pendekatan Personal",
+      "description": "Setiap strategi dikustomisasi sesuai dengan profil risiko, tujuan, dan preferensi investasi Anda."
+    },
+    "proven": {
+      "title": "Hasil Terbukti",
+      "description": "Konsisten menghasilkan alpha untuk klien dengan pendekatan investasi yang disiplin dan berbasis penelitian."
+    }
+  },
+  
+  "stats": {
+    "title": "Prestasi Kami",
+    "aum": "Assets Under Management",
+    "clients": "Klien Terpercaya",
+    "returns": "Rata-rata Return Tahunan"
+  },
+  
+  "testimonials": {
+    "title": "Apa Kata Klien Kami",
+    "subtitle": "Kepercayaan dan kepuasan klien adalah prioritas utama kami",
+    "client1": {
+      "quote": "Elite Capital Advisory telah membantu saya mencapai tujuan finansial yang tidak pernah saya bayangkan sebelumnya. Tim mereka sangat profesional dan responsif.",
+      "name": "Budi Santoso",
+      "title": "CEO, PT Teknologi Maju"
+    },
+    "client2": {
+      "quote": "Strategi investasi yang mereka berikan sangat sesuai dengan profil risiko saya. Return yang saya dapatkan melebihi ekspektasi.",
+      "name": "Siti Nurhaliza",
+      "title": "Pengusaha"
+    },
+    "client3": {
+      "quote": "Pelayanan yang excellent dan nasihat investasi yang sangat membantu dalam mengembangkan portofolio saya.",
+      "name": "Ahmad Wijaya",
+      "title": "Direktur Keuangan"
+    }
+  },
+  
+  "oldCta": {
+    "title": "Siap Mengoptimalkan Investasi Anda?",
+    "subtitle": "Bergabunglah dengan 500+ klien yang telah mempercayakan masa depan finansial mereka kepada kami.",
+    "button": "Konsultasi Gratis"
+  },
+
+  "about": {
+    "title": "Tentang Elite Capital Advisory",
+    "subtitle": "Membangun masa depan finansial yang cemerlang melalui keahlian dan inovasi",
+    "story": {
+      "title": "Kisah Kami",
+      "content1": "Elite Capital Advisory didirikan pada tahun 1999 dengan visi sederhana namun ambisius: memberikan layanan manajemen investasi kelas dunia yang dapat diakses oleh setiap individu yang ingin mencapai kebebasan finansial.",
+      "content2": "Selama lebih dari 25 tahun, kami telah berkembang menjadi salah satu perusahaan konsultan keuangan terdepan di Indonesia, dengan mengelola aset lebih dari $2.5 miliar dan melayani 500+ klien dari berbagai segmen.",
+      "content3": "Komitmen kami terhadap excellence, integritas, dan inovasi telah membawa kami meraih berbagai penghargaan industri dan yang terpenting, kepercayaan penuh dari klien-klien kami."
+    },
+    "mission": {
+      "title": "Misi Kami",
+      "content": "Memberdayakan setiap klien untuk mencapai potensi finansial maksimal mereka melalui strategi investasi yang dipersonalisasi, teknologi terdepan, dan layanan yang mengutamakan kepentingan klien."
+    },
+    "experience": "Tahun Pengalaman",
+    "satisfaction": "Tingkat Kepuasan",
+    "team": {
+      "title": "Tim Kepemimpinan",
+      "subtitle": "Para ahli berpengalaman yang memimpin Elite Capital Advisory menuju kesuksesan",
+      "ceo": {
+        "name": "Jonathan Davis",
+        "title": "Chief Executive Officer",
+        "description": "25+ tahun pengalaman di Wall Street dan industri keuangan Asia. Alumni Harvard Business School dengan spesialisasi portfolio management."
+      },
+      "cfo": {
+        "name": "Sarah Mitchell",
+        "title": "Chief Financial Officer",
+        "description": "CPA dan CFA dengan 20+ tahun pengalaman di audit keuangan dan manajemen risiko. Ahli dalam compliance dan regulatory affairs."
+      },
+      "cio": {
+        "name": "Robert Johnson",
+        "title": "Chief Investment Officer",
+        "description": "Veteran investasi dengan 30+ tahun pengalaman mengelola dana institusi. Track record menghasilkan alpha konsisten di berbagai market cycle."
+      }
+    },
+    "values": {
+      "title": "Nilai-nilai Kami",
+      "subtitle": "Prinsip fundamental yang memandu setiap keputusan dan tindakan kami",
+      "integrity": {
+        "title": "Integritas",
+        "description": "Transparansi penuh dan kejujuran dalam setiap aspek layanan kami"
+      },
+      "innovation": {
+        "title": "Inovasi",
+        "description": "Memanfaatkan teknologi dan metodologi terdepan untuk hasil optimal"
+      },
+      "excellence": {
+        "title": "Keunggulan",
+        "description": "Standar kualitas tertinggi dalam setiap layanan yang kami berikan"
+      },
+      "trust": {
+        "title": "Kepercayaan",
+        "description": "Membangun hubungan jangka panjang berdasarkan kepercayaan dan hasil"
+      }
+    },
+    "cta": {
+      "title": "Mari Bertemu dengan Tim Kami",
+      "subtitle": "Konsultasi personal dengan para ahli untuk merancang strategi investasi yang tepat untuk Anda",
+      "button": "Jadwalkan Pertemuan"
+    }
+  },
+
+  "contact": {
+    "title": "Hubungi Kami",
+    "subtitle": "Siap memulai perjalanan investasi Anda? Tim ahli kami siap membantu.",
+    "form": {
+      "title": "Kirim Pesan",
+      "firstName": "Nama Depan",
+      "lastName": "Nama Belakang", 
+      "email": "Email",
+      "phone": "Nomor Telepon",
+      "service": "Layanan yang Diminati",
+      "selectService": "Pilih layanan...",
+      "message": "Pesan",
+      "submit": "Kirim Pesan",
+      "success": "Terima kasih! Pesan Anda telah terkirim. Tim kami akan menghubungi Anda dalam 1x24 jam."
+    },
+    "info": {
+      "title": "Informasi Kontak",
+      "address": {
+        "title": "Alamat Kantor",
+        "line1": "Jl. Sudirman Kav. 25",
+        "line2": "Jakarta Selatan 12920, Indonesia"
+      },
+      "phone": {
+        "title": "Telepon",
+        "main": "+62 21 5555 1234",
+        "toll": "0800-1-ELITE (35483)"
+      },
+      "email": {
+        "title": "Email",
+        "general": "info{'@'}elitecapitaladvisory.com",
+        "support": "support{'@'}elitecapitaladvisory.com"
+      },
+      "hours": {
+        "title": "Jam Operasional",
+        "weekdays": "Senin - Jumat: 08:00 - 17:00",
+        "saturday": "Sabtu: 09:00 - 13:00",
+        "sunday": "Minggu: Tutup"
+      },
+      "social": "Ikuti Kami"
+    },
+    "map": {
+      "title": "Lokasi Kantor",
+      "subtitle": "Kunjungi kantor pusat kami di jantung distrik bisnis Jakarta",
+      "placeholder": "Peta Interaktif"
+    }
+  },
+
+  "language": {
+    "id": "Bahasa Indonesia",
+    "zh": "中文",
+    "ar": "العربية"
+  },
+
+  "about": {
+    "hero": {
+      "title": "About <span class=\"text-accent\">Dwianto Capital Advisory</span>",
+      "subtitle": "Leading capital advisory firm with deep expertise in strategic transactions and investment advisory services across Southeast Asia and beyond."
+    },
+    "story": {
+      "heading": "Our <span class=\"text-gradient\">Story</span>",
+      "paragraph1": "Founded with a vision to bridge the gap between capital and opportunity, Dwianto Capital Advisory has established itself as a trusted partner for businesses seeking strategic growth and investors looking for exceptional opportunities.",
+      "paragraph2": "Our firm was built on the principle that successful transactions require more than just financial expertise—they demand deep industry knowledge, cultural understanding, and a commitment to creating long-term value for all stakeholders.",
+      "paragraph3": "Today, we serve clients across multiple industries and geographies, facilitating complex cross-border transactions and providing strategic advisory services that drive sustainable growth and value creation."
+    },
+    "stats": {
+      "experience": "Years Experience",
+      "transactionValue": "Transaction Value",
+      "deals": "Completed Deals",
+      "countries": "Countries"
+    },
+    "mission": {
+      "title": "Our Mission",
+      "text": "To empower businesses and investors by providing exceptional capital advisory services that create sustainable value, foster growth, and build lasting partnerships across global markets."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "text": "To be the leading capital advisory firm in Southeast Asia, recognized for our expertise, integrity, and commitment to delivering exceptional results in every transaction we undertake."
+    },
+    "values": {
+      "heading": "Our <span class=\"text-gradient\">Core Values</span>",
+      "subtitle": "The principles that guide everything we do",
+      "integrity": {
+        "title": "Integrity",
+        "description": "We conduct business with the highest ethical standards and transparency in all our dealings."
+      },
+      "excellence": {
+        "title": "Excellence",
+        "description": "We strive for excellence in every aspect of our service delivery and client relationships."
+      },
+      "collaboration": {
+        "title": "Collaboration",
+        "description": "We believe in the power of collaboration and building strong partnerships with our clients."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "We continuously innovate our approaches to deliver cutting-edge solutions and value."
+      }
+    },
+    "leadership": {
+      "heading": "Our <span class=\"text-gradient\">Leadership Team</span>",
+      "subtitle": "Experienced professionals committed to delivering exceptional results",
+      "managingDirector": {
+        "title": "Managing Director",
+        "role": "Founder & CEO",
+        "description": "Over 15 years of experience in investment banking, M&A, and private equity across Southeast Asian markets."
+      },
+      "seniorDirector": {
+        "title": "Senior Director",
+        "role": "Head of Cross-border Transactions",
+        "description": "Specialist in international transactions with extensive experience in regulatory compliance and cross-border structuring."
+      },
+      "vicePresident": {
+        "title": "Vice President",
+        "role": "Head of Private Equity Advisory",
+        "description": "Expert in private equity transactions, fund raising, and portfolio company value enhancement strategies."
+      }
+    },
+    "globalReach": {
+      "heading": "Global <span class=\"text-gradient\">Reach</span>",
+      "subtitle": "Serving clients across multiple regions with local expertise and global perspective",
+      "southeastAsia": {
+        "title": "Southeast Asia",
+        "description": "Our home base with deep local knowledge and extensive network across ASEAN markets."
+      },
+      "asiaPacific": {
+        "title": "Asia Pacific",
+        "description": "Strategic partnerships enabling seamless transactions across major Asia Pacific markets."
+      },
+      "globalMarkets": {
+        "title": "Global Markets",
+        "description": "International network facilitating cross-border transactions in North America and Europe."
+      }
+    },
+    "cta": {
+      "title": "Partner with Us for Your Next Transaction",
+      "subtitle": "Experience the difference that expertise, integrity, and commitment can make in your capital advisory needs.",
+      "contactButton": "Contact Our Team",
+      "servicesButton": "Explore Our Services"
+    }
+  },
+
+  "servicesPage": {
+    "hero": {
+      "title": "Our <span class=\"text-accent\">Services</span>",
+      "subtitle": "Comprehensive capital advisory solutions designed to drive growth, maximize value, and achieve strategic objectives."
+    },
+    "overview": {
+      "title": "<span class=\"text-gradient\">Expert Advisory</span> Services",
+      "subtitle": "From strategic planning to transaction execution, we provide end-to-end advisory services tailored to your unique needs."
+    },
+    "ma": {
+      "title": "Merger & Acquisitions",
+      "description": "Our M&A team provides comprehensive advisory services throughout the entire transaction lifecycle, from strategic planning to post-merger integration.",
+      "service1": "Buy-side and sell-side M&A advisory",
+      "service2": "Strategic buyer identification and outreach",
+      "service3": "Comprehensive due diligence management",
+      "service4": "Valuation analysis and negotiation support",
+      "service5": "Transaction structuring and documentation",
+      "transactionsTitle": "Recent M&A Transactions",
+      "transaction1Title": "Technology Sector Acquisition",
+      "transaction1Description": "$150M cross-border acquisition of Southeast Asian fintech company",
+      "transaction2Title": "Manufacturing Merger",
+      "transaction2Description": "$250M merger of two leading industrial equipment manufacturers",
+      "transaction3Title": "Healthcare Acquisition",
+      "transaction3Description": "$80M acquisition of healthcare services provider"
+    },
+    "pe": {
+      "title": "Private Equity Advisory",
+      "description": "We provide comprehensive private equity advisory services to help investors identify opportunities, execute transactions, and maximize portfolio value.",
+      "statsTitle": "PE Advisory Expertise",
+      "stat1": "Fund Raising",
+      "stat2": "Portfolio Companies",
+      "stat3": "Average Return",
+      "stat4": "Successful Exits",
+      "service1": "Fund raising and LP relations",
+      "service2": "Investment sourcing and screening",
+      "service3": "Portfolio company value creation",
+      "service4": "Exit strategy planning and execution",
+      "service5": "Fund structuring and governance"
+    },
+    "crossBorder": {
+      "title": "Cross-border Investments",
+      "subtitle": "Navigate complex international markets with our specialized expertise in cross-border transactions and regulatory compliance.",
+      "stat1Label": "Countries",
+      "stat1Description": "Cross-border transaction experience across major markets",
+      "stat2Label": "International Deals",
+      "stat2Description": "Total value of cross-border transactions facilitated",
+      "stat3Label": "Jurisdictions",
+      "stat3Description": "Regulatory expertise across multiple legal systems",
+      "stat4Label": "Success Rate",
+      "stat4Description": "Cross-border transaction completion rate",
+      "service1Title": "Regulatory Compliance",
+      "service1Description": "Expert navigation of complex regulatory environments across multiple jurisdictions.",
+      "service2Title": "Tax Optimization",
+      "service2Description": "Strategic structuring to optimize tax efficiency in international transactions.",
+      "service3Title": "Currency Risk Management",
+      "service3Description": "Sophisticated hedging strategies to mitigate foreign exchange risks."
+    },
+    "matchmaking": {
+      "title": "Business Matchmaking",
+      "description": "Connect with the right partners, investors, and opportunities through our extensive global network and strategic relationship management.",
+      "service1Title": "Strategic Partnerships",
+      "service1Description": "Identify and facilitate strategic alliances that drive mutual growth and market expansion.",
+      "service2Title": "Investor Connections",
+      "service2Description": "Connect with qualified investors and capital sources aligned with your business objectives.",
+      "service3Title": "Acquisition Opportunities",
+      "service3Description": "Access proprietary deal flow and off-market opportunities through our network.",
+      "networkTitle": "Our Network Includes",
+      "network1": "Private equity and venture capital firms",
+      "network2": "Strategic corporate buyers",
+      "network3": "Family offices and high-net-worth individuals",
+      "network4": "Investment banks and financial institutions",
+      "network5": "Government development agencies",
+      "network6": "Industry leaders and entrepreneurs"
+    },
+    "exitStrategy": {
+      "title": "Exit Strategy Planning",
+      "subtitle": "Maximize business value and ensure successful transitions with comprehensive exit planning and execution strategies.",
+      "service1Title": "Strategic Planning",
+      "service1Description": "Develop comprehensive exit strategies aligned with business objectives and market conditions.",
+      "service2Title": "Value Enhancement",
+      "service2Description": "Implement value creation initiatives to maximize business valuation prior to exit.",
+      "service3Title": "Transaction Execution",
+      "service3Description": "Manage the entire exit process from preparation through closing and post-transaction integration.",
+      "optionsTitle": "Exit Options We Support",
+      "option1Title": "Strategic Sale",
+      "option1Description": "Sale to strategic buyers for synergistic value",
+      "option2Title": "Financial Sale",
+      "option2Description": "Sale to private equity or financial buyers",
+      "option3Title": "IPO",
+      "option3Description": "Public listing on domestic or international exchanges",
+      "option4Title": "MBO/MBI",
+      "option4Description": "Management buyouts and buy-ins"
+    },
+    "cta": {
+      "title": "Ready to Explore Our Services?",
+      "subtitle": "Let our experienced team help you achieve your strategic and financial objectives through expert advisory services.",
+      "contactButton": "Schedule Consultation",
+      "aboutButton": "Learn About Our Team"
+    }
+  },
+
+  "contactPage": {
+    "hero": {
+      "title": "Contact <span class=\"text-accent\">Us</span>",
+      "subtitle": "Ready to explore strategic opportunities? Get in touch with our expert team for personalized advisory services."
+    },
+    "form": {
+      "heading": "Send us a <span class=\"text-gradient\">Message</span>",
+      "description": "Fill out the form below and we'll get back to you within 24 hours to discuss your capital advisory needs.",
+      "nameLabel": "Name",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "companyLabel": "Company",
+      "subjectLabel": "Subject",
+      "messageLabel": "Message",
+      "namePlaceholder": "Your full name",
+      "emailPlaceholder": "your.email{'@'}company.com",
+      "phonePlaceholder": "+62 xxx xxxx xxxx",
+      "companyPlaceholder": "Your company name",
+      "subjectPlaceholder": "Select a service",
+      "messagePlaceholder": "Please provide details about your requirements, timeline, and any specific questions you have...",
+      "submitButton": "Send Message",
+      "sendingButton": "Sending...",
+      "subjectOption1": "M&A Advisory",
+      "subjectOption2": "Private Equity Advisory",
+      "subjectOption3": "Cross-border Investments",
+      "subjectOption4": "Business Matchmaking",
+      "subjectOption5": "Exit Strategy Planning",
+      "subjectOption6": "General Inquiry",
+      "successMessage": "Thank you for your message! We will get back to you within 24 hours.",
+      "errorMessage": "An error occurred while sending your message. Please try again.",
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "subjectRequired": "Subject is required",
+      "messageRequired": "Message is required"
+    },
+    "info": {
+      "heading": "Get in <span class=\"text-gradient\">Touch</span>",
+      "description": "Our team is ready to help you navigate complex capital markets and achieve your strategic objectives.",
+      "officeTitle": "Jakarta Office",
+      "address1": "Sudirman Central Business District",
+      "address2": "Jakarta 12190, Indonesia",
+      "phone": "+62 21 xxxx xxxx",
+      "email": "info{'@'}dwianto.capital",
+      "hoursTitle": "Business Hours",
+      "hours1Label": "Monday - Friday",
+      "hours1Time": "9:00 AM - 6:00 PM",
+      "hours2Label": "Saturday",
+      "hours2Time": "9:00 AM - 1:00 PM",
+      "hours3Label": "Sunday",
+      "hours3Time": "Closed",
+      "hoursNote": "* Available for urgent matters outside business hours",
+      "whyChooseTitle": "Why Choose Dwianto Capital?",
+      "whyChoose1": "10+ years of proven expertise",
+      "whyChoose2": "$2.5B+ in transaction value",
+      "whyChoose3": "Cross-border expertise",
+      "whyChoose4": "Personalized advisory approach"
+    },
+    "map": {
+      "heading": "Visit Our <span class=\"text-gradient\">Office</span>",
+      "subtitle": "Located in the heart of Jakarta's financial district",
+      "mapLabel": "Interactive Map",
+      "location": "Sudirman Central Business District, Jakarta"
+    },
+    "cta": {
+      "title": "Ready to Start Your Journey?",
+      "subtitle": "Schedule a consultation with our expert team to discuss your capital advisory needs and strategic objectives.",
+      "scheduleButton": "Schedule Call",
+      "servicesButton": "Explore Services"
+    }
+  }
+}

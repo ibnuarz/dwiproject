@@ -1,0 +1,377 @@
+{
+  "seo": {
+    "defaultTitle": "Dwianto Capital Advisory - 专业资本咨询与并购服务",
+    "defaultDescription": "提供专业资本咨询服务，包括并购、私募股权、跨境投资、商业配对和退出策略规划。",
+    "defaultKeywords": "资本咨询, 并购, 私募股权, 投资咨询, 商业咨询, Dwianto Capital, 雅加达",
+    "home": {
+      "title": "首页 - Dwianto Capital Advisory",
+      "description": "为印尼充满活力的市场提供并购、私募股权和跨境投资的专业支持。"
+    },
+    "about": {
+      "title": "关于我们 - Dwianto Capital Advisory",
+      "description": "了解Dwianto Capital Advisory - 我们在东南亚战略交易方面的使命、愿景和专业知识。"
+    },
+    "services": {
+      "title": "我们的服务 - Dwianto Capital Advisory",
+      "description": "全面的咨询服务，包括并购、私募股权、跨境投资、商业配对和退出策略。"
+    },
+    "insights": {
+      "title": "洞察 - Dwianto Capital Advisory",
+      "description": "关于东南亚并购、私募股权和跨境投资策略的专家见解和分析。"
+    },
+    "contact": {
+      "title": "联系我们 - Dwianto Capital Advisory",
+      "description": "联系 Dwianto Capital Advisory，获取关于并购、私募股权和跨境投资的专家指导。"
+    }
+  },
+  
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "服务",
+    "insights": "资讯",
+    "contact": "联系我们"
+  },
+  
+  "homepage": {
+    "hero": {
+      "title": "Dwianto Capital Advisory",
+      "subtitle": "为印尼充满活力的市场提供并购、私募股权和跨境投资的专业支持。",
+      "cta": "了解更多"
+    },
+    "coreService": {
+      "title": "远见资本的战略咨询",
+      "description": "Dwianto Capital Advisory是一家位于雅加达的精品咨询公司，专注于并购、私募股权、退出策略和跨境投资。我们为印尼的企业退出和资本交易提供全面的战略和法律协助。"
+    },
+    "whyUs": {
+      "title": "为什么选择我们",
+      "description": "Dwianto Capital Advisory成立旨在利用印尼蓬勃发展的新兴市场。结合深厚的本地洞察力和全球专业知识，我们提供无缝的端到端咨询服务，涵盖并购、私募股权、跨境投资、商业配对和退出策略，在每个阶段最大化价值。"
+    },
+    "advisoryServices": {
+      "title": "咨询服务概览",
+      "subtitle": "Dwianto Capital Advisory结合深厚的本地洞察力和全球专业知识，提供端到端的咨询服务",
+      "crossBorder": {
+        "title": "跨境投资",
+        "description": "我们的市场进入策略、监管指导和本地合作伙伴关系将全球资本与印尼的增长联系起来。"
+      },
+      "matchmaking": {
+        "title": "商业配对",
+        "description": "利用我们的网络，我们将印尼企业与国际投资者联系起来，实现互利合作。"
+      },
+      "ma": {
+        "title": "并购 (M&A)",
+        "description": "我们支持交易发起、资本结构、投资组合管理和战略退出，以获得最佳回报。"
+      },
+      "pe": {
+        "title": "私募股权咨询",
+        "description": "从目标筛选和尽职调查到估值、谈判和执行，我们推动无缝交易。"
+      },
+      "exit": {
+        "title": "退出策略",
+        "description": "全面的退出规划和执行，最大化估值并确保平稳过渡。"
+      }
+    },
+    "businessMatchmaking": {
+      "title": "商业配对",
+      "subtitle": "将印尼企业与全球投资者联系起来，实现量身定制的增长",
+      "valueMax": {
+        "title": "价值最大化",
+        "description": "通过将您与合适的投资者匹配来释放新的增长，每个合作伙伴关系都旨在实现最大影响。"
+      },
+      "personalized": {
+        "title": "个性化配对服务",
+        "description": "基于行业专业知识和长期战略契合度的量身定制连接。"
+      },
+      "crossBorder": {
+        "title": "跨境增长",
+        "description": "连接市场，扩大您在亚洲及其他地区的足迹。"
+      }
+    },
+    "cta": {
+      "title": "准备发展您的业务？",
+      "subtitle": "今天就与我们的专家团队讨论您的战略机会。",
+      "button": "预约咨询"
+    }
+  },
+
+  "about": {
+    "hero": {
+      "title": "关于 Dwianto Capital Advisory",
+      "subtitle1": "您发展业务，我们释放其真正价值。",
+      "subtitle2": "我们是一家位于雅加达的精品公司，提供端到端的并购、私募股权、退出策略规划和跨境咨询，结合深厚的本地洞察力和全球网络。",
+      "cta": "了解更多",
+      "trusted": "受领先行业专家信赖。"
+    },
+    "mission": {
+      "title": "我们的使命与愿景",
+      "text1": "在Dwianto Capital Advisory，我们的使命是以精确、诚信和战略清晰度赋能东南亚企业和投资者。",
+      "text2": "我们设想一个每笔交易都能释放新增长和共同成功的地区。"
+    },
+    "approach": {
+      "title": "我们的方法",
+      "subtitle": "我们提供全面集成的服务套件，融合并购、私募股权、跨境战略、商业配对和退出规划——量身定制以满足每位客户的目标。",
+      "measurable": {
+        "title": "可衡量的影响",
+        "description": "以结果为导向的方法，确保为您的业务带来切实的成果和持续改进。"
+      },
+      "unified": {
+        "title": "统一策略",
+        "description": "与您的战略目标保持一致的全面解决方案，以获得最佳结果。"
+      },
+      "tailored": {
+        "title": "量身定制的执行",
+        "description": "设计满足您独特业务需求的定制计划和行动。"
+      }
+    },
+    "expertise": {
+      "title": "我们的专业知识",
+      "subtitle": "发现我们为您的精确需求量身定制的专业利基咨询服务：",
+      "ma": {
+        "title": "并购服务",
+        "description": "端到端支持：目标筛选、尽职调查、估值、谈判、成交。"
+      },
+      "pe": {
+        "title": "私募股权咨询",
+        "description": "交易发起、资本结构、投资组合监督和退出设计。"
+      },
+      "crossBorder": {
+        "title": "跨境投资",
+        "description": "市场进入、监管指导和本地合作伙伴关系促进。"
+      },
+      "matchmaking": {
+        "title": "商业配对",
+        "description": "将印尼创新者与全球投资者联系起来，建立战略合作伙伴关系。"
+      },
+      "exit": {
+        "title": "退出策略规划",
+        "description": "完整的退出蓝图，最大化回报并确保平稳过渡。"
+      }
+    },
+    "founder": {
+      "title": "认识我们的创始人",
+      "name": "Ijlal Falih Dwianto",
+      "role": "创始人兼董事",
+      "bio1": "Ijlal Falih Dwianto是一名专攻国际商法的法学毕业生。他在国际律师事务所的并购、私募股权和合规方面的经验，以及对自己家族企业的管理，使他具备了监督印尼战略跨境交易的专业知识，特别是针对具有全球业务的企业。",
+      "bio2": "作为经验丰富的市场分析师和执业律师，Dwianto结合本地知识和全球执行力，为客户创造真正的价值。",
+      "cta": "了解更多"
+    },
+    "cta": {
+      "title": "准备好现在释放您的真正价值？",
+      "subtitle": "了解我们的精品专业知识如何改变您的下一笔交易。",
+      "button": "了解更多",
+      "trusted": "受到国际客户的信赖"
+    }
+  },
+
+  "services": {
+    "hero": {
+      "title": "我们的服务",
+      "subtitle": "并购、私募股权、跨境投资、商业配对和退出策略的定制咨询服务"
+    },
+    "ma": {
+      "title": "并购服务",
+      "subtitle": "全面的并购服务，有效提升价值并降低风险。",
+      "targetScreening": {
+        "title": "目标筛选",
+        "description": "战略性识别和评估符合您增长愿景的收购候选对象。"
+      },
+      "dueDiligence": {
+        "title": "尽职调查",
+        "description": "端到端的法律、财务和运营审查，发现风险和隐藏机会。"
+      },
+      "valuation": {
+        "title": "估值咨询",
+        "description": "深入的财务建模，确定公平市场价值并最大化投资回报率。"
+      },
+      "dealStructuring": {
+        "title": "交易结构与谈判",
+        "description": "制定最优交易框架并主导谈判，确保您获得最佳条款。"
+      },
+      "execution": {
+        "title": "交易执行与整合",
+        "description": "管理交易完成流程并协调并购后整合，实现无缝、价值驱动的成果。"
+      }
+    },
+    "pe": {
+      "title": "私募股权咨询",
+      "subtitle": "定制策略，优化您投资生命周期的每个阶段。",
+      "portfolio": {
+        "title": "投资组合监督与价值创造",
+        "description": "持续的绩效监控、KPI跟踪和战略指导，最大化回报。"
+      },
+      "exitStrategy": {
+        "title": "退出策略与实施",
+        "description": "制定和执行定制的退出计划，实现最大估值和平稳过渡。"
+      },
+      "capitalStructuring": {
+        "title": "资本结构与融资",
+        "description": "设计最优融资框架——股权、夹层融资或债务——支持增长。"
+      },
+      "dealOrigination": {
+        "title": "交易发起与采购",
+        "description": "识别针对您行业和目标的高潜力机会。"
+      },
+      "riskManagement": {
+        "title": "风险管理与合规",
+        "description": "确保您的投资组合遵守法规并积极缓解风险。"
+      }
+    },
+    "crossBorder": {
+      "title": "跨境投资",
+      "subtitle": "利用本地洞察力和国际网络，将全球资本与印尼机遇连接起来",
+      "marketEntry": {
+        "title": "市场进入策略",
+        "description": "制定进入印尼和东南亚市场的定制路线图，结合本地洞察力和竞争对手分析，加速您的启动并降低风险。"
+      },
+      "regulatory": {
+        "title": "监管合规",
+        "description": "在专家指导下应对印尼复杂的法律环境，涵盖许可、许可证和持续合规——确保您的投资安全无争议。"
+      },
+      "partnership": {
+        "title": "本地合作伙伴促进",
+        "description": "利用我们的深厚网络，将您与经过审查的本地合作伙伴、分销商和利益相关者联系起来——确保战略联盟推动增长并开启新机会。"
+      }
+    },
+    "matchmaking": {
+      "title": "商业配对服务",
+      "subtitle": "为印尼创新者和全球合作伙伴提供战略契合的精心介绍。",
+      "crossBorder": {
+        "title": "跨境增长",
+        "description": "在我们的专家指导和支持下扩大您的影响力并探索新市场。"
+      },
+      "valueMax": {
+        "title": "价值最大化",
+        "description": "通过量身定制的策略释放潜力，增强业务成果和盈利能力。"
+      },
+      "personalized": {
+        "title": "个性化配对",
+        "description": "与符合您愿景和业务目标的合作伙伴建立联系，实现互利共赢。"
+      }
+    },
+    "exitStrategy": {
+      "title": "退出策略规划",
+      "subtitle": "全面的退出蓝图，确保遗产并优化回报。",
+      "valuation": {
+        "title": "估值最大化",
+        "description": "凭借专业精准度和洞察力实现公司估值峰值。"
+      },
+      "structuring": {
+        "title": "交易结构",
+        "description": "制定平衡的交易以保护价值并有效管理风险。"
+      },
+      "handover": {
+        "title": "无缝交接",
+        "description": "无中断地顺利完成交易并进行整合。"
+      }
+    },
+    "advantage": {
+      "title": "我们的综合优势",
+      "subtitle": "Dwianto Capital Advisory将并购、私募股权等融合为一个连贯的服务套件。",
+      "maximizedValue": {
+        "title": "价值最大化",
+        "description": "专注于在投资过程的每个阶段提升价值的策略。"
+      },
+      "unifiedStrategy": {
+        "title": "统一策略",
+        "description": "全面的方法，使所有服务保持一致以获得最佳结果。"
+      },
+      "tailoredExecution": {
+        "title": "定制执行",
+        "description": "定制解决方案，旨在满足独特的客户需求和目标。"
+      }
+    },
+    "testimonials": {
+      "testimonial1": "Dwianto Capital Advisory提供了卓越的支持，确保我们的合并无缝进行且高度盈利。",
+      "testimonial2": "他们在跨境投资方面的专业知识帮助我们应对复杂情况，并在东南亚实现了显著增长。"
+    }
+  },
+
+  "insights": {
+    "hero": {
+      "title": "洞察与专业知识",
+      "subtitle": "深入探讨并购、私募股权和跨境策略",
+      "cta": "探索更多"
+    },
+    "readMore": "阅读更多",
+    "cards": {
+      "card1": {
+        "tag": "并购服务",
+        "date": "2026年1月15日",
+        "title": "驾驭东南亚跨境并购",
+        "description": "了解在东盟市场执行并购时的关键挑战和机遇。"
+      },
+      "card2": {
+        "tag": "私募股权",
+        "date": "2026年1月10日",
+        "title": "印尼科技领域的私募股权投资趋势",
+        "description": "分析私募股权流入印尼快速增长的技术和创业生态系统。"
+      },
+      "card3": {
+        "tag": "跨境投资",
+        "date": "2026年1月5日",
+        "title": "退出策略规划：最大化估值",
+        "description": "为企业主提供在战略退出前优化公司估值的最佳实践。"
+      },
+      "card4": {
+        "tag": "商业配对服务",
+        "date": "2025年12月28日",
+        "title": "印尼2026年新投资法规",
+        "description": "全面指南，介绍影响印尼外国直接投资的最新监管变化。"
+      },
+      "card5": {
+        "tag": "退出策略规划",
+        "date": "2025年12月20日",
+        "title": "跨境投资的增长行业",
+        "description": "识别东南亚吸引国际资本的高潜力行业。"
+      },
+      "card6": {
+        "tag": "私募股权咨询",
+        "date": "2025年12月15日",
+        "title": "并购必备尽职调查清单",
+        "description": "尽职调查过程中需重点关注的关键领域，以发现收购中的风险和机遇。"
+      }
+    },
+    "pagination": {
+      "previous": "上一页",
+      "next": "下一页"
+    }
+  },
+
+  "contact": {
+    "form": {
+      "title": "立即联系我们",
+      "subtitle": "联系我们获取关于并购、私募股权、退出策略、商业配对和跨境投资机会的专家指导。",
+      "firstName": "您的名字",
+      "email": "您的电子邮件地址",
+      "message": "您的消息",
+      "button": "发送消息"
+    },
+    "location": {
+      "title": "我们的位置",
+      "description": "Dwianto Capital Advisory 位于雅加达，为全球客户提供战略咨询服务，专注于并购和投资。",
+      "city": "雅加达",
+      "address": "Menara Prima, 雅加达南部",
+      "hoursTitle": "营业时间",
+      "hours": "上午10点 - 下午5点（雅加达时区）"
+    }
+  },
+
+  "footer": {
+    "description": "提供专业资本咨询服务，包括并购、私募股权咨询、跨境投资、商业配对和退出策略规划。",
+    "services": {
+      "title": "服务",
+      "ma": "并购",
+      "pe": "私募股权咨询",
+      "crossborder": "跨境投资",
+      "matchmaking": "商业配对",
+      "exit": "退出策略规划"
+    },
+    "contact": {
+      "title": "联系信息",
+      "email": "contact@dwiantocapital.com",
+      "location": "印度尼西亚，雅加达",
+      "phone": "+62 21 1234 5678"
+    },
+    "copyright": "© {year} Dwianto Capital Advisory. 版权所有。"
+  }
+}
